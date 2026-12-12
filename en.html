@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcf9ee">
+  <meta name="description" content="Combo Clear is a hex tile puzzle. Line up matching colors to reveal new layers, explore the Level Trail, or beat your best in Endless mode.">
+  <meta property="og:title" content="Combo Clear">
+  <meta property="og:description" content="Combo Clear is a hex tile puzzle. Line up matching colors to reveal new layers, explore the Level Trail, or beat your best in Endless mode.">
+  <meta property="og:image" content="assets/en/key-art.webp">
+  <link rel="alternate" hreflang="zh-Hans" href="index.html">
+  <link rel="alternate" hreflang="zh-Hant" href="zh-hant.html">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="alternate" hreflang="x-default" href="index.html">
+  <title>Combo Clear</title>
+  <link rel="icon" href="assets/icon.webp">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap navigation">
+      <a class="brand" href="en.html" aria-label="Combo Clear home">
+        <img src="assets/icon.webp" width="42" height="42" alt="">
+        <span>Combo Clear</span>
+      </a>
+      <div class="nav-right">
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a class="nav-anchor" href="#how">How to play</a>
+          <a class="nav-button" href="#gallery">Gameplay</a>
+        </nav>
+        <nav class="languages" aria-label="Page language">
+          <a href="index.html" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文">简体</a>
+          <a href="zh-hant.html" lang="zh-Hant" hreflang="zh-Hant" aria-label="繁體中文">繁體</a>
+          <a href="en.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true"></span>A layered hex tile puzzle</p>
+          <h1>Let the day go,<br><em>one layer at a time.</em></h1>
+          <p class="hero-lead">Line up four tiles of the same color to clear a layer. Plan for what’s underneath and one move can set off the next clear.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#gallery">See the game</a>
+            <a class="button button-outline" href="#how">Learn how to play</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <picture>
+            <source media="(max-width: 650px)" srcset="assets/en/key-art-small.webp">
+            <img src="assets/en/key-art.webp" width="1440" height="960" fetchpriority="high" alt="Green, orange, and purple tile stacks on a sunlit hex board, with a rabbit beside it">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="how wrap" id="how" aria-labelledby="how-title">
+      <div class="section-heading">
+        <p class="eyebrow">The basics</p>
+        <h2 id="how-title">Look a layer ahead.</h2>
+      </div>
+      <div class="rule-grid">
+        <article class="rule">
+          <div class="rule-art art-place" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3>Pick your spot</h3>
+          <p>Choose a tile from your hand and drag it to an empty space on the hex board.</p>
+        </article>
+        <article class="rule">
+          <div class="rule-art art-line" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <h3>Line up four</h3>
+          <p>Match four or more top layers along any of the board’s three axes to clear that line.</p>
+        </article>
+        <article class="rule">
+          <div class="rule-art art-stack" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3>Set off a combo</h3>
+          <p>If the colors revealed underneath form another line, they clear too. One move can trigger several rounds.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="gallery-scroll" id="gallery">
+          <div class="gallery-sticky">
+            <div class="section-heading">
+              <p class="eyebrow">Gameplay</p>
+              <h2 id="gallery-title">How will you play today?</h2>
+              <p class="scroll-hint" hidden>Scroll to explore five gameplay scenes.</p>
+            </div>
+            <div class="gallery-visual">
+              <div class="gallery-stage">
+                <article class="gallery-card" id="scene-challenge" data-scene="challenge">
+                  <img src="assets/scene-challenge.webp" width="1440" height="720" loading="lazy" alt="">
+                  <div class="gallery-description">
+                    <h3>Challenge levels</h3>
+                    <p class="scene-title">Give yourself a little applause with every star.</p>
+                    <p>Learn seven ways to play in the first 35 levels, from scoring within a move limit to clearing layers. Find your own solution and go for more stars.</p>
+                  </div>
+                </article>
+                <article class="gallery-card" id="scene-endless" data-scene="endless">
+                  <img src="assets/scene-endless.webp" width="1440" height="720" loading="lazy" alt="">
+                  <div class="gallery-description">
+                    <h3>Endless mode</h3>
+                    <p class="scene-title">One more move. Your best is still ahead.</p>
+                    <p>Build your score on a changing board. Pick up a run where you left off, revisit it in a replay, or try to beat your personal best.</p>
+                  </div>
+                </article>
+                <article class="gallery-card" id="scene-trail" data-scene="trail">
+                  <img src="assets/scene-trail.webp" width="1440" height="720" loading="lazy" alt="">
+                  <div class="gallery-description">
+                    <h3>Level Trail</h3>
+                    <p class="scene-title">There’s something new around every bend.</p>
+                    <p>Clear levels to move along the trail. Revisit a puzzle to collect missing stars or go for a four-star finish.</p>
+                  </div>
+                </article>
+                <article class="gallery-card" id="scene-rabbit" data-scene="rabbit">
+                  <img src="assets/scene-rabbit.webp" width="1440" height="720" loading="lazy" alt="">
+                  <div class="gallery-description">
+                    <h3>Rabbit trail</h3>
+                    <p class="scene-title">One small move can bring someone home.</p>
+                    <p>Follow the footprints to find the tiles in the way. Clear every layer along the path and the rabbit can hop home.</p>
+                  </div>
+                </article>
+                <article class="gallery-card" id="scene-styles" data-scene="styles">
+                  <img src="assets/scene-styles.webp" width="1440" height="720" loading="lazy" alt="">
+                  <div class="gallery-description">
+                    <h3>Tile styles</h3>
+                    <p class="scene-title">Dress the board in a color that makes you smile.</p>
+                    <p>Mix and match 15 patterns and nine palettes. Preview your choices on tiles with one, two, or three layers.</p>
+                  </div>
+                </article>
+              </div>
+              <div class="gallery-tabs" role="group" aria-label="Choose a gameplay scene" hidden>
+                <button type="button" data-gallery="challenge" aria-label="Challenge levels" title="Challenge levels" aria-pressed="false" aria-controls="scene-challenge"></button>
+                <button type="button" data-gallery="endless" aria-label="Endless mode" title="Endless mode" aria-pressed="false" aria-controls="scene-endless"></button>
+                <button type="button" data-gallery="trail" aria-label="Level Trail" title="Level Trail" aria-pressed="false" aria-controls="scene-trail"></button>
+                <button type="button" data-gallery="rabbit" aria-label="Rabbit trail" title="Rabbit trail" aria-pressed="false" aria-controls="scene-rabbit"></button>
+                <button type="button" data-gallery="styles" aria-label="Tile styles" title="Tile styles" aria-pressed="false" aria-controls="scene-styles"></button>
+              </div>
+            </div>
+            <div class="scroll-progress" aria-hidden="true"><span></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-content">
+      <span>Combo Clear</span>
+      <nav aria-label="Footer navigation">
+        <a href="privacy-en.html">Privacy Policy</a>
+        <a href="terms-en.html">Terms of Use</a>
+        <a href="support-en.html">Game Support</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcf9ee">
+  <meta name="description" content="《层层消除》是一款六角叠层益智游戏。让同色棋子成线、揭开下一层，沿关卡小径闯关或在无尽模式挑战纪录。">
+  <meta property="og:title" content="层层消除 · Combo Clear">
+  <meta property="og:description" content="《层层消除》是一款六角叠层益智游戏。让同色棋子成线、揭开下一层，沿关卡小径闯关或在无尽模式挑战纪录。">
+  <meta property="og:image" content="assets/key-art.webp">
+  <link rel="alternate" hreflang="zh-Hans" href="index.html">
+  <link rel="alternate" hreflang="zh-Hant" href="zh-hant.html">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="alternate" hreflang="x-default" href="index.html">
+  <title>层层消除 · Combo Clear</title>
+  <link rel="icon" href="assets/icon.webp">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap navigation">
+      <a class="brand" href="index.html" aria-label="层层消除首页">
+        <img src="assets/icon.webp" width="42" height="42" alt="">
+        <span>层层消除<small>COMBO CLEAR</small></span>
+      </a>
+      <div class="nav-right">
+        <nav class="primary-nav" aria-label="主导航">
+          <a class="nav-anchor" href="#how">玩法</a>
+          <a class="nav-button" href="#gallery">玩法展示</a>
+        </nav>
+        <nav class="languages" aria-label="页面语言">
+          <a href="index.html" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文" aria-current="page">简体</a>
+          <a href="zh-hant.html" lang="zh-Hant" hreflang="zh-Hant" aria-label="繁體中文">繁體</a>
+          <a href="en.html" lang="en" hreflang="en" aria-label="English">EN</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true"></span>六角叠层益智游戏</p>
+          <h1>把今天的烦恼，<br><em>一层一层消掉。</em></h1>
+          <p class="hero-lead">四枚同色棋子连成线，就能消掉一层。看准下一层的颜色，让一次落子引发下一波消除。</p>
+          <div class="actions">
+            <a class="button button-primary" href="#gallery">探索游戏玩法</a>
+            <a class="button button-outline" href="#how">了解基本玩法</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <picture>
+            <source media="(max-width: 650px)" srcset="assets/key-art-small.webp">
+            <img src="assets/key-art.webp" width="1440" height="960" fetchpriority="high" alt="阳光下的六角棋盘上摆着绿色、橙色和紫色的叠层棋子，一只小兔站在棋盘旁">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="how wrap" id="how" aria-labelledby="how-title">
+      <div class="section-heading">
+        <p class="eyebrow">基本玩法</p>
+        <h2 id="how-title">下一层，决定下一手。</h2>
+      </div>
+      <div class="rule-grid">
+        <article class="rule">
+          <div class="rule-art art-place" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3>选好落点</h3>
+          <p>从手牌挑一枚棋子，把它拖到六角棋盘的空格上。</p>
+        </article>
+        <article class="rule">
+          <div class="rule-art art-line" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <h3>四枚同色成线</h3>
+          <p>沿棋盘任一条轴连起至少四枚同色顶层，消去这一排的表层。</p>
+        </article>
+        <article class="rule">
+          <div class="rule-art art-stack" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3>揭层触发连消</h3>
+          <p>露出的新颜色如果再次成线，就会接着消除。一手也能连炸多轮。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="gallery-scroll" id="gallery">
+          <div class="gallery-sticky">
+            <div class="section-heading">
+              <p class="eyebrow">玩法展示</p>
+              <h2 id="gallery-title">今天想怎么玩？</h2>
+              <p class="scroll-hint" hidden>向下滚动，探索五种玩法。</p>
+            </div>
+            <div class="gallery-visual">
+              <div class="gallery-stage">
+                <article class="gallery-card" id="scene-challenge" data-scene="challenge">
+                  <img src="assets/scene-challenge.webp" width="1440" height="720" loading="lazy" alt="">
+                  <div class="gallery-description">
+                    <h3>挑战关卡</h3>
+                    <p class="scene-title">每一颗星，都是给自己的掌声。</p>
+                    <p>从限步高分到限层清盘，前 35 关带你练习七种玩法。熟悉目标后，试着用自己的路线拿下更多星星。</p>
+                  </div>
+                </article>
+                <article class="gallery-card" id="scene-endless" data-scene="endless">
+                  <img src="assets/scene-endless.webp" width="1440" height="720" loading="lazy" alt="">
+                  <div class="gallery-description">
+                    <h3>无尽模式</h3>
+                    <p class="scene-title">再落一手，今天的纪录还没写完。</p>
+                    <p>在不断变化的棋盘上积累分数。暂时离开也可以接着玩，还能回放精彩对局，挑战自己的本机纪录。</p>
+                  </div>
+                </article>
+                <article class="gallery-card" id="scene-trail" data-scene="trail">
+                  <img src="assets/scene-trail.webp" width="1440" height="720" loading="lazy" alt="">
+                  <div class="gallery-description">
+                    <h3>关卡小径</h3>
+                    <p class="scene-title">每走一步，前面都有新的风景。</p>
+                    <p>通关就能向前走。回到走过的关卡，补齐遗漏的星星，或向四星成绩发起挑战。</p>
+                  </div>
+                </article>
+                <article class="gallery-card" id="scene-rabbit" data-scene="rabbit">
+                  <img src="assets/scene-rabbit.webp" width="1440" height="720" loading="lazy" alt="">
+                  <div class="gallery-description">
+                    <h3>小兔回家</h3>
+                    <p class="scene-title">你的小小一步，是它的回家路。</p>
+                    <p>沿脚印寻找挡路的棋子。消掉路线上的每一层，小兔就能沿小路回到屋里。</p>
+                  </div>
+                </article>
+                <article class="gallery-card" id="scene-styles" data-scene="styles">
+                  <img src="assets/scene-styles.webp" width="1440" height="720" loading="lazy" alt="">
+                  <div class="gallery-description">
+                    <h3>棋子皮肤</h3>
+                    <p class="scene-title">让棋盘染上今天的好心情。</p>
+                    <p>从 15 种图案和 9 套配色中搭配，预览一层、两层和三层棋子的效果。</p>
+                  </div>
+                </article>
+              </div>
+              <div class="gallery-tabs" role="group" aria-label="选择玩法" hidden>
+                <button type="button" data-gallery="challenge" aria-label="挑战关卡" title="挑战关卡" aria-pressed="false" aria-controls="scene-challenge"></button>
+                <button type="button" data-gallery="endless" aria-label="无尽模式" title="无尽模式" aria-pressed="false" aria-controls="scene-endless"></button>
+                <button type="button" data-gallery="trail" aria-label="关卡小径" title="关卡小径" aria-pressed="false" aria-controls="scene-trail"></button>
+                <button type="button" data-gallery="rabbit" aria-label="小兔回家" title="小兔回家" aria-pressed="false" aria-controls="scene-rabbit"></button>
+                <button type="button" data-gallery="styles" aria-label="棋子皮肤" title="棋子皮肤" aria-pressed="false" aria-controls="scene-styles"></button>
+              </div>
+            </div>
+            <div class="scroll-progress" aria-hidden="true"><span></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-content">
+      <span>层层消除 · Combo Clear</span>
+      <nav aria-label="页脚导航">
+        <a href="privacy.html">隐私政策</a>
+        <a href="terms.html">使用条款</a>
+        <a href="support.html">游戏支持</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
